@@ -1,0 +1,5 @@
+{
+  "name": "Gen0",
+  "description": "A v0-like generative UI tool powered by Gemini 3 Pro. Transforms ideas and sketches into functional mobile web apps in two steps: Plan & Execute.",
+  "requestFramePermissions": []
+}
